@@ -1,4 +1,4 @@
-[![Header](Chinesebg-header-red-2K-2848x832.png)
+![Header](Chinesebg-header-red-2K-2848x832.png)
 <div align=center>
   <img src=https://count.getloli.com/@BG's%20Blog?theme=capoo-2&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto>
   <h1>我是惟！</h1>
