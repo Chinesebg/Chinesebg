@@ -25,5 +25,8 @@
   <img src=https://img.shields.io/badge/OnePlus%2012%20%26%20Android%2016-3f48cc?style=for-the-badge&logo=oneplus&logoColor=red>
 </div>
 
+## 致谢/Thanks
+- 🥰感谢[Martin Heinz](https://github.com/MartinHeinz)的[主页项目](https://github.com/MartinHeinz/MartinHeinz)和[文章参考](https://towardsdatascience.com/build-a-stunning-readme-for-your-github-profile-9b80434fe5d7/)！
+
 
 
