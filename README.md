@@ -1,4 +1,4 @@
-![Header](Chinesebg-header-red-2K-2848x832.png)
+![Header](https://github.com/Chinesebg/Chinesebg/blob/701d15eadf52ebad1a776aac26e35f15a349bb9e/BG%20banner.png)
 <div align=center>
   <img src=https://count.getloli.com/@BG's%20Blog?theme=capoo-2&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto>
   <h1>我是惟！</h1>
